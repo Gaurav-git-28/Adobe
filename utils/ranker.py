@@ -1,4 +1,3 @@
-# utils/ranker.py
 import faiss
 import numpy as np
 

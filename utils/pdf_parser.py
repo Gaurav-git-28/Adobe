@@ -1,4 +1,3 @@
-# utils/pdf_parser.py
 import fitz  # PyMuPDF
 
 def extract_pages_from_pdf(filepath):

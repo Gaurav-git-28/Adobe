@@ -1,7 +1,6 @@
 import nltk
 from nltk.tokenize import sent_tokenize
 
-# Ensure 'punkt' is available
 nltk.download('punkt', quiet=True)
 
 def split_into_sentences(text):
